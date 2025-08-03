@@ -1,0 +1,241 @@
+
+*{
+    margin: 0;
+    padding: 0;
+}
+.head{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 20px;
+    
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 97vw;
+  z-index: 1000;
+  background-color: white; /* Important: so content behind is hidden */
+  padding: 10px 20px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Optional: add shadow */
+
+
+}
+.aboutSection{
+    display: flex;
+    gap: 20px;
+    
+}
+.aboutSection select{
+    border: none;
+    outline: none;
+    font-size: 16px;
+    height: 30px;
+    font-weight: bold;
+    
+    
+}
+.aboutSection select:hover ,.para:hover{
+    color: rgb(8, 91, 112);
+    cursor: pointer;
+}
+.aboutSection #aboutUs ,#ourWork ,#courses{
+    width: 95px;
+}
+#getInvolved{
+    width: 120px;
+}
+
+.logo img{
+    width: 100px;
+    height: 50px;
+}
+.para{
+    font-size: 18px;
+    height: 30px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+}
+.donateBtn button{
+    height: 40px;
+    width: 150px;
+    border-radius: 5px;
+    font-size: 20px;
+    color: white;
+    background-color: rgb(21, 153, 153);
+    font-weight: bold;
+    border: none;
+}
+.donateBtn button:hover{
+    cursor: pointer;
+}
+.bg img{
+    width: 99.9%;
+}
+#biodata{
+    display: flex;
+    text-align: center;
+    width: 90%;
+    justify-content: space-evenly;
+    background-color: white;
+    height: 100%;
+    border-top-left-radius: 15px;
+    border-bottom-left-radius: 15px;
+    align-items: center;
+}
+.places{
+    display: flex;
+    
+    box-shadow: 2px 2px 10px 1px;
+    width: 100%;
+    height: 150px;
+    
+    border-radius: 15px;
+}
+#btnSection{
+    background-color: rgb(20, 134, 134);
+    height: 100%;
+    border-top-right-radius: 15px;
+    border-bottom-right-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    padding: 0 30px;
+}
+#biodata div h3{
+    color: rgb(14, 187, 187);
+    font-size: 50px;
+}
+#biodata div p{
+    font-size: 20px;
+    font-weight: bold;
+}
+.abtsecc{
+    background-color: rgb(200, 250, 250);
+    padding: 50px 70px;
+}
+#btnSection div p{
+    color: white;
+    font-size: 20px;
+}
+#btnSection div button{
+    color: white;
+    background-color: black;
+    height: 40px;
+    width: 150px;
+    border-radius: 10px;
+    border: none;
+    font-size: 15px;
+}
+.textSection{
+    width: 50%;
+    margin-left: 47%;
+    padding: 50px;
+}
+.textSection h2{
+    font-size: 40px;
+    font-weight: bold;
+    color: rgb(19, 131, 131);
+    padding: 30px 0;
+}
+.textSection p{
+    font-size: 20px;
+    padding: 20px 0;
+}
+.eventSection{
+    background-color: black;
+    height: auto;
+    padding-bottom: 50px;
+}
+.highlight{
+    color: white;
+    width: 50%;
+}
+.photoSection{
+    width: 50%;
+
+}
+.highlight h2{
+    color: rgb(6, 182, 182);
+    font-size: 50px;
+    padding: 20px 0;
+    margin-bottom: 30px;
+}
+.highlight p{
+    font-size: 18px;
+
+}
+.evt{
+  display: flex;
+    padding: 50px 80px;
+    gap: 40px;
+}
+.card{
+    background-color: white;
+    height: 350px;
+    width: 300px;
+    margin-bottom: 50px;
+    border-radius: 10px;
+}
+.card img{
+    height:200px ;
+    width: 300px;
+    border-radius: 10px;
+}
+.card h3{
+    padding: 10px 10px;
+}
+.card p{
+    padding: 20px 10px;
+}
+.cardsecc{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 20px;
+}
+.donarSection{
+    background-color: rgb(10, 136, 136);
+    align-items: center;
+}
+.donarSection h2{
+    color: white;
+    text-align: center;
+    font-size: 50px;
+    padding: 30px 0;
+}
+.phhotoo{
+    display: flex;
+    gap: 30px;
+    padding: 20px 70px;
+}
+.duplicate img{
+    height: 200px;
+    width: 220px;
+    border-radius: 20px;
+    
+}
+.footer{
+    display: flex;
+    justify-content: space-evenly;
+}
+h4{
+    font-size: 30px;
+    padding: 30px 100px;
+}
+.footer div p{
+    font-size: 20px;
+    text-align: center;
+    padding-bottom: 20px;
+}
+.ftr{
+    background-color: black;
+    height: 40px;
+    width: 100%;
+    text-align: center;
+    padding: 10px 0;
+}
+.ftr p{
+    font-size: 30px;
+    font-weight: bold;
+    color: white;
+}
